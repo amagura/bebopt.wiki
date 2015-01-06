@@ -43,7 +43,7 @@ hello
 > Creates a long option object.  see [.sO](https://github.com/amagura/bebopt/wiki/API#soopt-name-callback-help-text) for more details.
 
 ## .longOption(opt-name, callback)
-> Creates a long option. If `callback` is omitted, then option is considered a [child](https:/github.com/amagura/bebopt/wiki/API#children).
+> Creates a long option. If `callback` is omitted, then option is considered a [child](https://github.com/amagura/bebopt/wiki/API#children).
 
 ## .longOpt
 > an alias to `.longOption`
