@@ -1,8 +1,8 @@
 # API (v0.2)
 
 ### Index
-* [Public Methods](https://github.com/amagura/bebopt/wiki/API#Public-Methods)
-* [Terminology](https://github.com/amagura/bebopt/wiki/API#Terminology)
+* [Public Methods](https://github.com/amagura/bebopt/wiki/API#public-methods)
+* [Terminology](https://github.com/amagura/bebopt/wiki/API#terminology)
 
 ---
 
@@ -30,10 +30,20 @@ hello
 > Sets the current [parent](https://github.com/amagura/bebopt/wiki/API#parents) option's help-text to `string`.
 
 ## .sO(opt-name, callback, help-text)
-> Creates a short option object with the name `opt-name`, and the properties `callback` and `help-text`.<br />
-> `callback` and `help-text` can be passed in any order as long as they appear after `opt-name`.<br />
+> Creates a short option object with the name `opt-name`, and the properties `callback` and `help-text`, which may be passed in any order so long as they come after `opt-name`.<br />
 > If `callback` is omitted, then the option object will be created as a [child](https:/github.com/amagura/bebopt/wiki/API#children).
 
-## .lO(opt-name, callback, help-test)
+## .shortOption(opt-name, callback)
+> Creates a short option.  If `callback` is omitted, then option is created as a [child](https:/github.com/amagura/bebopt/wiki/API#children)
+
+## .shortOpt
+> an alias to `.shortOption`
+
+## .lO(opt-name, callback, help-text)
 > Creates a long option object.  see [.sO](https://github.com/amagura/bebopt/wiki/API#soopt-name-callback-help-text) for more details.
 
+## .longOption(opt-name, callback)
+> Creates a long option. If `callback` is omitted, then option is considered a [child](https:/github.com/amagura/bebopt/wiki/API#children).
+
+## .longOpt
+> an alias to `.longOption`
