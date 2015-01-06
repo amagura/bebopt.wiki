@@ -35,5 +35,5 @@ hello
 > If `callback` is omitted, then the option object will be created as a [child](https:/github.com/amagura/bebopt/wiki/API#children).
 
 ## .lO(opt-name, callback, help-test)
-> Creates a long option object.  see [.sO](
+> Creates a long option object.  see [.sO](https://github.com/amagura/bebopt/wiki/API#soopt-name-callback-help-text) for more details.
 
