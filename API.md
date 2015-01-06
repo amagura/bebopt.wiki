@@ -9,7 +9,7 @@
 # Public Methods
 All public methods are guaranteed to return a reference to `this`, or raise an exception on misuse.
 
-### .usage(string)
+## .usage(string)
 > Sets `this._usage` to `string`; it is the first thing printed by [printHelp](https://github.com/amagura/bebopt/wiki/API#printHelp)
 
 #### Example:
@@ -20,10 +20,20 @@ var argv = Bebopt
      this.printHelp();
      process.exit(0);
   }).parse();
-/*
+/**
 hello
-    -h    print this message and exit
-*/
+   -h    print this message and exit
+**/
 ```
-## Methods for defining options `.sO(OPT-NAME, CB, HELP-STRING)` or `.sO(OPT-NAME, HELP-STRING, CB)`
+
+## .help(string)
+> Sets the current [parent](https://github.com/amagura/bebopt/wiki/API#parents) option's help-text to `string`.
+
+## .sO(opt-name, callback, help-text)
+> Creates a short option object with the name `opt-name`, and the properties `callback` and `help-text`.<br />
+> `callback` and `help-text` can be passed in any order as long as they appear after `opt-name`.<br />
+> If `callback` is omitted, then the option object will be created as a [child](https:/github.com/amagura/bebopt/wiki/API#children).
+
+## .lO(opt-name, callback, help-test)
+> Creates a long option object.  see [.sO](
 
