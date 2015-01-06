@@ -54,10 +54,16 @@ An option is considered a _valid_ parent option if it:
 
 1. has a callback
 
-Parent options are no longer valid after `.help()` has been called on them or a child.
+Parent options are no longer valid after `.help()` has been called on them or its child.
+
+A parent can only have one child.
 
 ### Children
 An option is considered a _valid_ child option if it:
 
 1. has no callback
 2. has a _valid_ parent option preceding it
+
+A child can only have one parent.  (sorry it's a cruel world :P )
+
+__WARNING__ Each child option has a copy of its parent option in the current version.
