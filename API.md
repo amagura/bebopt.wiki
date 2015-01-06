@@ -64,6 +64,6 @@ An option is considered a _valid_ child option if it:
 1. has no callback
 2. has a _valid_ parent option preceding it
 
-A child can only have one parent.  (sorry it's a cruel world :P)
+A child can only have one parent.  <sup>sorry it's a cruel world :P</sup>
 
 __WARNING__ Each child option has a copy of its parent option in the current version.
