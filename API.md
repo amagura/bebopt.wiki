@@ -54,7 +54,9 @@ An option is considered a _valid_ parent option if it:
 
 1. has a callback
 
-Parent options are no longer valid after `.help()` has been called on them or its child.
+Each time a valid parent option is created, the global parent-ref is set.
+
+The global parent-ref is no longer valid after `.help()` has been called on it or its child.
 
 A parent can only have one child.
 
