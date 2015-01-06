@@ -31,10 +31,10 @@ hello
 
 ## .sO(opt-name, callback, help-text)
 > Creates a short option object with the name `opt-name`, and the properties `callback` and `help-text`, which may be passed in any order so long as they come after `opt-name`.<br />
-> If `callback` is omitted, then the option object will be created as a [child](https:/github.com/amagura/bebopt/wiki/API#children).
+> If `callback` is omitted, then the option object will be created as a [child](https://github.com/amagura/bebopt/wiki/API#children).
 
 ## .shortOption(opt-name, callback)
-> Creates a short option.  If `callback` is omitted, then option is created as a [child](https:/github.com/amagura/bebopt/wiki/API#children)
+> Creates a short option.  If `callback` is omitted, then option is created as a [child](https://github.com/amagura/bebopt/wiki/API#children)
 
 ## .shortOpt
 > an alias to `.shortOption`
