@@ -49,14 +49,14 @@ hello
 > an alias to `.longOption`
 
 # Terminology
-## Parents
+### Parents
 An option is considered a _valid_ parent option if it:
 
 1. has a callback
 
 Parent options are no longer valid after `.help()` has been called on them or a child.
 
-## Children
+### Children
 An option is considered a _valid_ child option if it:
 
 1. has no callback
