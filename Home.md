@@ -1,1 +1,1 @@
-# API (v0.2)
+# Welcome to the Bebopt wiki!
