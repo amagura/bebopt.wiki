@@ -58,6 +58,8 @@ Parent options are no longer valid after `.help()` has been called on them or it
 
 A parent can only have one child.
 
+Each parent has a copy of its child. <sup>in case they get lost? :P</sup>
+
 ### Children
 An option is considered a _valid_ child option if it:
 
@@ -66,4 +68,4 @@ An option is considered a _valid_ child option if it:
 
 A child can only have one parent.  <sup>sorry it's a cruel world :P</sup>
 
-__WARNING__ Each child option has a copy of its parent option in the current version.
+Each child option has a copy of its parent option in the current version.  And by copy, I mean a direct copy.
