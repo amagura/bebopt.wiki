@@ -4,6 +4,10 @@
 * [Public Methods](https://github.com/amagura/bebopt/wiki/API#public-methods)
  - [.usage](https://github.com/amagura/bebopt/wiki/API#usagestring--this)
  - [.parse](https://github.com/amagura/bebopt/wiki/API#parseargs--hash)
+ - [.define](https://github.com/amagura/bebopt/wiki/API#definename-help-text-callback--this)
+   - [Long Options](https://github.com/amagura/bebopt/wiki/API#long-options)
+   - [Short Options](https://github.com/amagura/bebopt/wiki/API#short-options)
+ - [.alias](https://github.com/amagura/bebopt/wiki/API#aliaskeys-aliases--this)
 
 ---
 
@@ -83,9 +87,7 @@ The following `name` suffixes have special meanings:
 * `:` &rarr; option accepts a required argument
 * `::` &rarr; option accepts an optional argument
 * `<no suffix>` &rarr; option does not accept any arguments; defaults to true when present, and false when absent.
-&nbsp;
----
-&nbsp;
+
 The `help-text` and `callback` args can be passed in any order, so long as they come after `name`.
 
 ### Short Options
@@ -101,7 +103,7 @@ Long options are limited to multi-character names. (e.g. `help`, `version`)
 ```
 
 ## .alias(keys, aliases) &rarr; `this`
-defines option `aliases` for option `keys`.
+defines alias options for option _keys_.
 
 A _key_ may have multiple _aliases_, but an _alias_ cannot be assigned to more than one _key_.
 
