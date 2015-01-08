@@ -6,7 +6,7 @@
  - [.parse](https://github.com/amagura/bebopt/wiki/API#parseargs--hash)
  - [.define](https://github.com/amagura/bebopt/wiki/API#definename-help-text-callback--this)
    - [Long Options](https://github.com/amagura/bebopt/wiki/API#long-options)
-   - [Short Options](https://github.com/amagura/bebopt/wiki/API#short-options)
+    - [Short Options](https://github.com/amagura/bebopt/wiki/API#short-options)
  - [.alias](https://github.com/amagura/bebopt/wiki/API#aliaskeys-aliases--this)
 
 ---
