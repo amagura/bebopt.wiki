@@ -81,7 +81,9 @@ The following `name` suffixes have special meanings:
 * `:` &rarr; option accepts a required argument
 * `::` &rarr; option accepts an optional argument
 * `<no suffix>` &rarr; option does not accept any arguments; defaults to true when present, and false when absent.
+&nbsp;
 ---
+&nbsp;
 `help-text` and `callback` can be passed in any order, so long as they come after `name`.
 
 ### Short Options
