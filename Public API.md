@@ -55,7 +55,7 @@ var argv = new Bebopt
   ]);
 console.log(argv);
 ```
-#### Output 1:
+#### Output:
 ```javascript
 // the callback didn't return anything: making `after' undefined.
 { h: { before: 'bar', after: undefined }}
@@ -72,7 +72,7 @@ var argv = new Bebopt
   ]);
 console.log(argv);
 ```
-#### Output 2:
+#### Output:
 ```javascript
 // the callback returned `true'.
 { h: { before: 'bar', after: true }}
