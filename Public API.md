@@ -88,13 +88,13 @@ The following `name` suffixes have special meanings:
 
 The `help-text` and `callback` args can be passed in any order, so long as they come after `name`.
 
-### Short Options
+#### Short Options
 Short options are limited to single character names.  (e.g. `h`, `v`)
 ```javascript
 .define('h', 'foobar', function(){}); // defines `-h'
 ```
 
-### Long Options
+#### Long Options
 Long options are limited to multi-character names. (e.g. `help`, `version`)
 ```javascript
 .define('help', 'foobar', function(){}); // defines `--help'
