@@ -1,7 +1,7 @@
 
 
 
-# 0.2.x
+# Version 0.2.x
 
 ### Index
 * [Public Methods](https://github.com/amagura/bebopt/wiki/API#public-methods)
