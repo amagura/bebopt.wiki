@@ -101,21 +101,20 @@ Long options are limited to multi-character names. (e.g. `help`, `version`)
 ```
 
 ## *`this`* &larr; .alias(aliases)
-defines alias options for option _keys_.
+define aliases for an immediately preceding option definition.
 
-A _key_ may have multiple _aliases_, but an _alias_ cannot be assigned to more than one _key_.
-
-If _keys_ is an array, then _aliases_ should also be an array of equal length, and their contents should occur pairwise. (i.e. `aliases[n]` is assigned to `keys[n]`)
-
+##### NOTE
+calling `.alias` without prefacing it with an option defintion will raise an exception.
 #### Example:
 ```javascript
 var argv = new Bebopt
   .usage('hello')
   .define('h', '\tfoo', function(){})
-  .alias('help', 'h')
+  .alias('help')
   .parse(['--help'])
 ```
 #### Output:
 ```
-foo
+hello
+  foo
 ```
