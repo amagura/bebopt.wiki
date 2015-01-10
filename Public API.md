@@ -1,6 +1,7 @@
 
 
 
+
 # Version 0.2.x
 
 ### Index
@@ -16,7 +17,7 @@
 
 # Public Methods
 
-## .usage(string) &rarr; `this`
+## _`this`_ &larr; .usage(string)
 Sets the usage-string printed by [printHelp](https://github.com/amagura/bebopt/wiki/API#printHelp) to `string`; it is the first thing printed by [printHelp](https://github.com/amagura/bebopt/wiki/API#printHelp)
 
 #### Example:
@@ -34,7 +35,7 @@ hello
   -h    print this message and exit
 ```
 
-## .parse([args]) &rarr; `Hash`
+## _`Hash`_ &larr; .parse([args])
 Parses `args`, or `process.argv` if `args` is undefined.
 The hash returned by `.parse` is of the form:
 
@@ -59,7 +60,7 @@ var argv = new Bebopt
 console.log(argv);
 ```
 &nbsp;
-#### Output:
+OUTPUT(1)
 ```javascript
 // the callback didn't return anything: making `after' undefined.
 { h: { before: 'bar', after: undefined }}
@@ -84,7 +85,7 @@ console.log(argv);
 { h: { before: 'bar', after: true }}
 ```
 
-## .define(name, help-text, callback) &rarr; `this`
+## _`this`_ &larr; .define(name, help-text, callback)
 defines an option named `name`.
 
 The following `name` suffixes have special meanings:
@@ -106,7 +107,7 @@ Long options are limited to multi-character names. (e.g. `help`, `version`)
 .define('help', 'foobar', function(){}); // defines `--help'
 ```
 
-## .alias(keys, aliases) &rarr; `this`
+## *`this`* &larr; .alias(aliases)
 defines alias options for option _keys_.
 
 A _key_ may have multiple _aliases_, but an _alias_ cannot be assigned to more than one _key_.
