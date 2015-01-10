@@ -44,7 +44,6 @@ The hash returned by `.parse` is of the form:
   }
 }
 ```
-&nbsp;
 #### Example 1:
 ```javascript
 var argv = new Bebopt
@@ -56,13 +55,11 @@ var argv = new Bebopt
   ]);
 console.log(argv);
 ```
-&nbsp;
 #### Output 1:
 ```javascript
 // the callback didn't return anything: making `after' undefined.
 { h: { before: 'bar', after: undefined }}
 ```
-&nbsp;
 #### Example 2:
 ```javascript
 var argv = new Bebopt
