@@ -9,13 +9,15 @@
    - [Long Options](https://github.com/amagura/bebopt/wiki/Public-API#long-options)
     - [Short Options](https://github.com/amagura/bebopt/wiki/Public-API#short-options)
  - [.alias](https://github.com/amagura/bebopt/wiki/Public-API#this--aliasaliases)
+* [Callback Methods](https://github.com/amagura/bebopt/wiki/Public-API#callbacks-methods)
+  - [printHelp](https://github.com/amagura/bebopt/wiki/Public-API#undefined--printhelpcb)
 
 ---
 
 # Public Methods
 
 ## _`this`_ &larr; .usage(string)
-Sets the usage-string printed by [printHelp](https://github.com/amagura/bebopt/wiki/API#printHelp) to `string`; it is the first thing printed by [printHelp](https://github.com/amagura/bebopt/wiki/API#printHelp)
+Sets the usage-string printed by [printHelp](https://github.com/amagura/bebopt/wiki/Public-API#undefined--printhelpcb) to `string`; it is the first thing printed by [printHelp](https://github.com/amagura/bebopt/wiki/Public-API#undefined--printhelpcb)
 
 #### Example:
 ```javascript
@@ -109,6 +111,7 @@ calling `.alias` without prefacing it with an option defintion will raise an exc
 ```javascript
 var argv = new Bebopt
   .usage('hello')
+  .usage('hello')
   .define('h', '\tfoo', function(){})
   .alias('help')
   .parse(['--help'])
@@ -118,3 +121,11 @@ var argv = new Bebopt
 hello
   foo
 ```
+
+# Callback Methods
+Public functions intended to only be used within option callbacks.
+
+## *`undefined`* &larr; printHelp(cb)
+prints program usage, followed by the help text for each option defined.
+
+see [usage](https://github.com/amagura/bebopt/wiki/Public-API#this--usagestring) for an example.
