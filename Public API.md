@@ -72,8 +72,7 @@ var argv = new Bebopt
   ]);
 console.log(argv);
 ```
-&nbsp;
-#### Output:
+#### Output 2:
 ```javascript
 // the callback returned `true'.
 { h: { before: 'bar', after: true }}
