@@ -11,7 +11,7 @@
  - [.alias](https://github.com/amagura/bebopt/wiki/Public-API#this--aliasaliases)
 * [Callback Methods](https://github.com/amagura/bebopt/wiki/Public-API#callback-methods)
   - [printHelp](https://github.com/amagura/bebopt/wiki/Public-API#undefined--printhelpcb)
-  - [log](https://github.com/amagura/bebopt/wiki/PUBLIC-API#undefined--log...)
+  - [log](https://github.com/amagura/bebopt/wiki/PUBLIC-API#undefined--log)
 
 ---
 
