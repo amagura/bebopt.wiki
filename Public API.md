@@ -9,7 +9,7 @@
    - [Long Options](https://github.com/amagura/bebopt/wiki/Public-API#long-options)
     - [Short Options](https://github.com/amagura/bebopt/wiki/Public-API#short-options)
  - [.alias](https://github.com/amagura/bebopt/wiki/Public-API#this--aliasaliases)
-* [Callback Methods](https://github.com/amagura/bebopt/wiki/Public-API#callbacks-methods)
+* [Callback Methods](https://github.com/amagura/bebopt/wiki/Public-API#callback-methods)
   - [printHelp](https://github.com/amagura/bebopt/wiki/Public-API#undefined--printhelpcb)
 
 ---
