@@ -2,6 +2,7 @@
 
 
 
+
 # Version 0.2.x
 
 ### Index
@@ -60,7 +61,7 @@ var argv = new Bebopt
 console.log(argv);
 ```
 &nbsp;
-OUTPUT(1)
+#### Output 1:
 ```javascript
 // the callback didn't return anything: making `after' undefined.
 { h: { before: 'bar', after: undefined }}
