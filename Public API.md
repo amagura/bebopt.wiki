@@ -2,13 +2,13 @@
 # Version 0.2.x
 
 ### Index
-* [Public Methods](https://github.com/amagura/bebopt/wiki/API#public-methods)
- - [.usage](https://github.com/amagura/bebopt/wiki/API#this--usagestring)
- - [.parse](https://github.com/amagura/bebopt/wiki/API#hash--parseargs)
- - [.define](https://github.com/amagura/bebopt/wiki/API#this--definename-help-text-callback)
-   - [Long Options](https://github.com/amagura/bebopt/wiki/API#long-options)
-    - [Short Options](https://github.com/amagura/bebopt/wiki/API#short-options)
- - [.alias](https://github.com/amagura/bebopt/wiki/API#this--aliasaliases)
+* [Public Methods](https://github.com/amagura/bebopt/wiki/Public-API#public-methods)
+ - [.usage](https://github.com/amagura/bebopt/wiki/Public-API#this--usagestring)
+ - [.parse](https://github.com/amagura/bebopt/wiki/Public-API#hash--parseargs)
+ - [.define](https://github.com/amagura/bebopt/wiki/Public-API#this--definename-help-text-callback)
+   - [Long Options](https://github.com/amagura/bebopt/wiki/Public-API#long-options)
+    - [Short Options](https://github.com/amagura/bebopt/wiki/Public-API#short-options)
+ - [.alias](https://github.com/amagura/bebopt/wiki/Public-API#this--aliasaliases)
 
 ---
 
