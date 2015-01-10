@@ -31,6 +31,7 @@ var argv = new Bebopt
 hello
   -h    print this message and exit
 ```
+[Top](https://github.com/amagura/bebopt/wiki/Public-API#index)
 
 ## _`Hash`_ &larr; .parse([args])
 Parses `args`, or `process.argv` if `args` is undefined.
@@ -78,6 +79,8 @@ console.log(argv);
 { h: { before: 'bar', after: true }}
 ```
 
+[Top](https://github.com/amagura/bebopt/wiki/Public-API#index)
+
 ## _`this`_ &larr; .define(name, help-text, callback)
 defines an option named `name`.
 
@@ -100,6 +103,8 @@ Long options are limited to multi-character names. (e.g. `help`, `version`)
 .define('help', 'foobar', function(){}); // defines `--help'
 ```
 
+[Top](https://github.com/amagura/bebopt/wiki/Public-API#index)
+
 ## *`this`* &larr; .alias(aliases)
 define aliases for an immediately preceding option definition.
 
@@ -118,3 +123,4 @@ var argv = new Bebopt
 hello
   foo
 ```
+[Top](https://github.com/amagura/bebopt/wiki/Public-API#index)
