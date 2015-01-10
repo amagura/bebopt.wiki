@@ -3,12 +3,12 @@
 
 ### Index
 * [Public Methods](https://github.com/amagura/bebopt/wiki/API#public-methods)
- - [.usage](https://github.com/amagura/bebopt/wiki/API#usagestring--this)
- - [.parse](https://github.com/amagura/bebopt/wiki/API#parseargs--hash)
- - [.define](https://github.com/amagura/bebopt/wiki/API#definename-help-text-callback--this)
+ - [.usage](https://github.com/amagura/bebopt/wiki/API#this--usagestring)
+ - [.parse](https://github.com/amagura/bebopt/wiki/API#hash--parseargs)
+ - [.define](https://github.com/amagura/bebopt/wiki/API#this--definename-help-text-callback)
    - [Long Options](https://github.com/amagura/bebopt/wiki/API#long-options)
     - [Short Options](https://github.com/amagura/bebopt/wiki/API#short-options)
- - [.alias](https://github.com/amagura/bebopt/wiki/API#aliaskeys-aliases--this)
+ - [.alias](https://github.com/amagura/bebopt/wiki/API#this--aliasaliases)
 
 ---
 
