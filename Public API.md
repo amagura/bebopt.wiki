@@ -119,7 +119,6 @@ console.log(argv);
 ```javascript
 var argv = new Bebopt
   .usage('hello')
-  .usage('hello')
   .define('h:', '\tfoo', function(){ return true; })
   .parse([
     '-h',
@@ -164,7 +163,6 @@ calling `.alias` without prefacing it with an option defintion will raise an exc
 ```javascript
 var argv = new Bebopt
   .usage('hello')
-  .usage('hello')
   .define('h', '\tfoo', function(){})
   .alias('help')
   .parse(['--help'])
@@ -189,7 +187,6 @@ If given a single argument, log will print the output of `util.inspect(ARG)` to 
 #### Example:
 ```javascript
 var argv = new Bebopt
-  .usage('hello')
   .usage('hello')
   .define('i', 'blah', function(i) {
       this.log(i);
